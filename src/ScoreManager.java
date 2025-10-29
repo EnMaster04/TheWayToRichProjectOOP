@@ -16,7 +16,6 @@ public class ScoreManager {
     public boolean isDoubleScore() { return doubleScore; }
     public void setDoubleScore(boolean v) { doubleScore = v; }
 
-    // ปิด x2 อัตโนมัติหลัง ms (ใช้ java.util.Timer ง่ายๆ)
     public void scheduleDoubleScoreOff(long ms) {
         Timer t = new Timer();
         t.schedule(new TimerTask(){

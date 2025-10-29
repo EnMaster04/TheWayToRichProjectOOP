@@ -22,7 +22,7 @@ public class SpawnManager implements Runnable {
                 long now = System.nanoTime();
                 double dt = (now - lastUpdateNanos) / 1_000_000_000.0;
                 lastUpdateNanos = now;
-                cameraX += gp.getWorldSpeed() * dt * 1500.0;
+                cameraX += gp.getWorldSpeed() * dt * 3000.0;
                 
                 // fill ground  if score = 500 / game over endfill gorund
                 fillGround();
@@ -82,7 +82,7 @@ public class SpawnManager implements Runnable {
     private void fillGround() {
         if (gp.isGameOver() || gp.getScore().getScore() >= 500) return;
 
-        final double buffer = 10000; 
+        final double buffer = 20000; 
         double targetWorldX = cameraX + GamePanel.W + buffer;
 
         while (groundCursorX < targetWorldX) {
