@@ -1,0 +1,3 @@
+Collectible
+Damageable
+PowerUp

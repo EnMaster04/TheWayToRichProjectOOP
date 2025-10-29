@@ -1,0 +1,4 @@
+Coin
+Gold
+ItemInvincible
+ItemDoubleScore
